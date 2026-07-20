@@ -7,7 +7,7 @@ function Navbar() {
       {/* Logo */}
       <div className="logo-section">
         <img
-          src="/images/logo.png"
+          src="logo.png"
           alt="Rossy Events"
           className="logo"
         />
