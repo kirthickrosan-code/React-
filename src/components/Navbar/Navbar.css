@@ -1,0 +1,211 @@
+/* ===========================
+   SIDEBAR
+=========================== */
+
+.sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+
+    width: 240px;
+    height: 100vh;
+
+    background: linear-gradient(180deg, #0f4884, #06315d);
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+    padding: 30px 20px;
+
+    box-shadow: 5px 0 15px rgba(0,0,0,0.15);
+
+    z-index: 1000;
+}
+
+/* ===========================
+   LOGO SECTION
+=========================== */
+
+.logo-section {
+    text-align: center;
+}
+
+.logo {
+    width: 90px;
+    height: 90px;
+    object-fit: contain;
+    border-radius: 50%;
+    background: white;
+    padding: 8px;
+}
+
+.logo-name {
+    margin-top: 15px;
+    color: white;
+    font-size: 24px;
+    font-weight: 600;
+}
+
+/* ===========================
+   NAVIGATION
+=========================== */
+
+.nav-links {
+    list-style: none;
+    margin-top: 40px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.nav-links li {
+    width: 100%;
+}
+
+.nav-links a {
+    display: block;
+
+    text-decoration: none;
+
+    color: white;
+
+    padding: 14px 18px;
+
+    border-radius: 10px;
+
+    font-size: 17px;
+    font-weight: 500;
+
+    transition: 0.3s ease;
+}
+
+/* Hover */
+
+.nav-links a:hover {
+    background: rgba(255,255,255,0.18);
+
+    transform: translateX(8px);
+
+    color: #ffd700;
+}
+
+/* Active Link */
+
+.nav-links a:focus {
+    background: white;
+    color: #0f4884;
+}
+
+/* ===========================
+   FOOTER
+=========================== */
+
+.sidebar-footer {
+    text-align: center;
+}
+
+/* Logout Button */
+
+.logout-btn {
+
+    width: 100%;
+
+    padding: 12px;
+
+    border: none;
+
+    border-radius: 10px;
+
+    background: white;
+
+    color: #0f4884;
+
+    font-size: 17px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: .3s;
+}
+
+.logout-btn:hover {
+
+    background: #ffd700;
+
+    color: black;
+
+    transform: scale(1.05);
+}
+
+/* ===========================
+   SCROLLBAR
+=========================== */
+
+.sidebar::-webkit-scrollbar {
+    width: 5px;
+}
+
+.sidebar::-webkit-scrollbar-thumb {
+    background: white;
+    border-radius: 10px;
+}
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+
+@media (max-width: 992px) {
+
+    .sidebar {
+
+        width: 100%;
+
+        height: auto;
+
+        position: relative;
+
+        flex-direction: row;
+
+        align-items: center;
+
+        justify-content: space-between;
+
+        padding: 15px 20px;
+    }
+
+    .logo-section {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .logo {
+        width: 55px;
+        height: 55px;
+    }
+
+    .logo-name {
+        margin: 0;
+        font-size: 20px;
+    }
+
+    .nav-links {
+
+        flex-direction: row;
+
+        flex-wrap: wrap;
+
+        justify-content: center;
+
+        margin-top: 0;
+
+        gap: 10px;
+    }
+
+    .sidebar-footer {
+        display: none;
+    }
+}

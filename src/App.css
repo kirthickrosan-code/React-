@@ -1,0 +1,126 @@
+/* ==========================
+   GOOGLE FONT
+========================== */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* ==========================
+   RESET
+========================== */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#f5f7fb;
+    color:#333;
+    overflow-x:hidden;
+}
+
+/* ==========================
+   ROOT APP
+========================== */
+.app{
+    display:flex;
+    min-height:100vh;
+}
+
+/* ==========================
+   MAIN CONTENT
+========================== */
+
+.main-content{
+    margin-left:240px;          /* Sidebar Width */
+    width:calc(100% - 240px);
+    min-height:100vh;
+}
+
+/* ==========================
+   SECTION
+========================== */
+
+section{
+    padding:80px 60px;
+}
+
+/* ==========================
+   SECTION TITLE
+========================== */
+
+.section-title{
+    text-align:center;
+    margin-bottom:50px;
+}
+
+.section-title h2{
+    font-size:40px;
+    color:#0f4884;
+    margin-bottom:15px;
+}
+
+.section-title p{
+    font-size:18px;
+    color:#666;
+    max-width:800px;
+    margin:auto;
+    line-height:30px;
+}
+
+/* ==========================
+   BUTTON
+========================== */
+
+button{
+    font-family:inherit;
+    cursor:pointer;
+    transition:.3s;
+}
+
+/* ==========================
+   LINKS
+========================== */
+
+a{
+    text-decoration:none;
+    color:inherit;
+}
+
+/* ==========================
+   IMAGE
+========================== */
+
+img{
+    max-width:100%;
+    display:block;
+}
+
+/* ==========================
+   RESPONSIVE
+========================== */
+
+@media(max-width:992px){
+
+.main-content{
+    margin-left:0;
+    width:100%;
+}
+
+section{
+    padding:60px 25px;
+}
+
+.section-title h2{
+    font-size:32px;
+}
+
+.section-title p{
+    font-size:16px;
+}
+
+}

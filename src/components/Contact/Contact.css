@@ -1,0 +1,172 @@
+/* ===========================
+   CONTACT SECTION
+=========================== */
+
+.contact-section{
+    width:100%;
+    min-height:100vh;
+    padding:80px 60px;
+    background:#ffffff;
+}
+
+/* ===========================
+   HEADER
+=========================== */
+
+.contact-header{
+    text-align:center;
+    margin-bottom:60px;
+}
+
+.contact-header h1{
+    font-size:42px;
+    color:#0f4884;
+    margin-bottom:20px;
+}
+
+.contact-header p{
+    width:70%;
+    margin:auto;
+    font-size:18px;
+    color:#555;
+    line-height:30px;
+}
+
+/* ===========================
+   CONTAINER
+=========================== */
+
+.contact-container{
+    display:flex;
+    gap:50px;
+}
+
+/* ===========================
+   CONTACT INFO
+=========================== */
+
+.contact-info{
+    flex:1;
+}
+
+.contact-info h2{
+    color:#0f4884;
+    margin-bottom:25px;
+    font-size:32px;
+}
+
+.info-box{
+    background:#f8f9fc;
+    padding:20px;
+    margin-bottom:20px;
+    border-left:5px solid #0f4884;
+    border-radius:10px;
+}
+
+.info-box h3{
+    color:#0f4884;
+    margin-bottom:10px;
+}
+
+.info-box p{
+    color:#555;
+    line-height:28px;
+}
+
+/* ===========================
+   CONTACT FORM
+=========================== */
+
+.contact-form{
+    flex:1;
+}
+
+.contact-form form{
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+}
+
+.contact-form input,
+.contact-form textarea{
+
+    width:100%;
+
+    padding:15px;
+
+    border:1px solid #ccc;
+
+    border-radius:10px;
+
+    font-size:16px;
+
+    outline:none;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus{
+
+    border-color:#0f4884;
+}
+
+.contact-form button{
+
+    background:#0f4884;
+
+    color:white;
+
+    border:none;
+
+    padding:15px;
+
+    font-size:18px;
+
+    border-radius:10px;
+
+    cursor:pointer;
+
+    transition:.3s;
+}
+
+.contact-form button:hover{
+
+    background:#06315d;
+}
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+
+@media(max-width:992px){
+
+.contact-container{
+
+    flex-direction:column;
+}
+
+.contact-header p{
+
+    width:90%;
+}
+
+}
+
+@media(max-width:768px){
+
+.contact-section{
+
+    padding:60px 25px;
+}
+
+.contact-header h1{
+
+    font-size:34px;
+}
+
+.contact-header p{
+
+    width:100%;
+    font-size:16px;
+}
+
+}

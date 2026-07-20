@@ -1,0 +1,167 @@
+/* ===========================
+   SLIDER SECTION
+=========================== */
+
+.slider-section {
+    width: 100%;
+    min-height: 100vh;
+    padding: 60px 40px;
+    background: #f5f7fb;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+/* ===========================
+   HEADING
+=========================== */
+
+.slider-heading {
+    font-size: 42px;
+    color: #0f4884;
+    margin-bottom: 50px;
+    font-weight: 700;
+}
+
+/* ===========================
+   SLIDER CONTAINER
+=========================== */
+
+.slider-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+}
+
+/* ===========================
+   CARDS
+=========================== */
+
+.slider-cards {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.card {
+    transition: all 0.4s ease;
+    text-align: center;
+}
+
+.card img {
+    width: 220px;
+    height: 320px;
+    object-fit: cover;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+/* ===========================
+   CENTER CARD
+=========================== */
+
+.active-card {
+    transform: scale(1.15);
+    z-index: 10;
+}
+
+.active-card img {
+    width: 280px;
+    height: 400px;
+}
+
+.active-card h2 {
+    margin-top: 20px;
+    font-size: 28px;
+    color: #0f4884;
+    font-weight: 600;
+}
+
+/* ===========================
+   SIDE CARDS
+=========================== */
+
+.side-card {
+    opacity: 0.6;
+    transform: scale(0.85);
+}
+
+/* ===========================
+   BUTTONS
+=========================== */
+
+.slider-btn {
+    width: 55px;
+    height: 55px;
+    border: none;
+    border-radius: 50%;
+    background: #0f4884;
+    color: white;
+    font-size: 28px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.slider-btn:hover {
+    background: #06315d;
+    transform: scale(1.1);
+}
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+
+@media (max-width: 992px) {
+
+    .slider-container {
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    .slider-cards {
+        gap: 15px;
+    }
+
+    .card img {
+        width: 140px;
+        height: 200px;
+    }
+
+    .active-card img {
+        width: 180px;
+        height: 260px;
+    }
+
+    .active-card h2 {
+        font-size: 20px;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .slider-heading {
+        font-size: 30px;
+    }
+
+    .slider-cards {
+        gap: 10px;
+    }
+
+    .card img {
+        width: 110px;
+        height: 160px;
+    }
+
+    .active-card img {
+        width: 150px;
+        height: 220px;
+    }
+
+    .slider-btn {
+        width: 45px;
+        height: 45px;
+        font-size: 22px;
+    }
+}

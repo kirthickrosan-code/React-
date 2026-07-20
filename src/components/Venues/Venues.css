@@ -1,0 +1,159 @@
+/* ===========================
+   VENUES SECTION
+=========================== */
+
+.venues-section {
+    width: 100%;
+    min-height: 100vh;
+    padding: 80px 50px;
+    background: #ffffff;
+}
+
+/* ===========================
+   HEADER
+=========================== */
+
+.venues-header {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.venues-header h1 {
+    font-size: 42px;
+    color: #0f4884;
+    margin-bottom: 20px;
+    font-weight: 700;
+}
+
+.venues-header p {
+    width: 70%;
+    margin: auto;
+    font-size: 18px;
+    color: #555;
+    line-height: 30px;
+}
+
+/* ===========================
+   VENUES GRID
+=========================== */
+
+.venues-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 35px;
+}
+
+/* ===========================
+   VENUE CARD
+=========================== */
+
+.venue-card {
+    background: #fff;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+    transition: 0.4s ease;
+}
+
+.venue-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 35px rgba(15,72,132,0.25);
+}
+
+/* ===========================
+   IMAGE
+=========================== */
+
+.venue-card img {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+}
+
+/* ===========================
+   CONTENT
+=========================== */
+
+.venue-content {
+    padding: 25px;
+}
+
+.venue-content h2 {
+    color: #0f4884;
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+.venue-content p {
+    color: #666;
+    font-size: 16px;
+    line-height: 28px;
+    margin-bottom: 10px;
+}
+
+.venue-content h3 {
+    color: #e67e22;
+    font-size: 22px;
+    margin: 20px 0;
+}
+
+/* ===========================
+   BUTTON
+=========================== */
+
+.venue-content button {
+    width: 100%;
+    padding: 12px;
+    background: #0f4884;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 17px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.venue-content button:hover {
+    background: #06315d;
+}
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+
+@media (max-width: 992px) {
+
+    .venues-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .venues-header p {
+        width: 90%;
+    }
+
+}
+
+@media (max-width: 768px) {
+
+    .venues-container {
+        grid-template-columns: 1fr;
+    }
+
+    .venues-header h1 {
+        font-size: 34px;
+    }
+
+    .venues-header p {
+        width: 100%;
+        font-size: 16px;
+    }
+
+    .venue-content h2 {
+        font-size: 22px;
+    }
+
+    .venue-content h3 {
+        font-size: 20px;
+    }
+
+}
